@@ -1,0 +1,36 @@
+# 1. Создаём .gitignore (критично для безопасности и размера)
+@'
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+node_modules/
+backend/uploads/
+monitor_downloads.py
+project_listing.py
+
+# Проектные данные (НЕ коммитим!)
+data/
+*.log
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/settings.json
+.idea/
+'@ | Set-Content -Path ".gitignore" -Encoding UTF8
+
+# 2. Инициализация и первый коммит
+git init
+git add .
+git commit -m "feat: zamer MVP - initial commit (FastAPI, OpenCV calibration, Canvas UI)"
